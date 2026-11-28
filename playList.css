@@ -38,7 +38,7 @@ body {
     align-items: baseline;
     border-bottom: 2px solid #bda04955;
     padding-bottom: 0.5rem;
-    margin-bottom: 1.2rem;
+    margin-bottom: 1rem;
     letter-spacing: 1px;
     text-shadow: 0 2px 3px #00000088;
     flex-wrap: wrap;
@@ -65,6 +65,38 @@ body {
     font-style: italic;
     color: #cfb991aa;
     letter-spacing: 0.5px;
+}
+
+/* ----- playback controls ----- */
+.player-controls {
+    display: flex;
+    gap: 0.5rem;
+    flex-wrap: wrap;
+    margin-bottom: 1rem;
+}
+
+.ctrl-btn {
+    background: #2f2c3a88;
+    color: #e7dec9;
+    border: 1px solid #bda04944;
+    border-radius: 999px;
+    padding: 0.35rem 0.8rem;
+    font-family: inherit;
+    font-style: italic;
+    font-size: 0.8rem;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.ctrl-btn:hover {
+    border-color: #bda04999;
+    background: #3d394b;
+}
+
+.ctrl-btn.active {
+    background: #bda04933;
+    border-color: #bda049;
+    color: #fff8e7;
 }
 
 /* ----- grid: ROUTINE · CHILL / MOTIVE · FAVORITE ----- */

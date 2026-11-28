@@ -3,38 +3,40 @@
 
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=yes">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>my playlist · chill focus</title>
-<link rel="stylesheet" href="playList.css">
+    <link rel="stylesheet" href="playList.css">
 </head>
 
 <body>
 
-    <!-- main playlist card -->
     <div class="playlist-card">
-        <!-- header: MY PLAYLIST -->
         <div class="playlist-header">
             <h1>MY PLAYLIST</h1>
+            <span class="now-playing-status" id="status-text">select a track</span>
         </div>
 
-        <!-- grid: ROUTINE / MOTIVE · CHILL / FOCUS with song lists -->
         <div class="mood-grid">
             <!-- ROUTINE column -->
             <div class="category">
                 <div class="category-title">Routine</div>
-                <div class="song-item">
+                <div class="song-item" data-audio="audio-morning">
+                    <span class="play-icon">▶</span>
                     <span class="song-name">Morning Azkar</span>
                     <span class="song-duration">16:53</span>
                 </div>
-                <div class="song-item">
+                <div class="song-item" data-audio="audio-yaseen">
+                    <span class="play-icon">▶</span>
                     <span class="song-name">Surah Yaseen</span>
                     <span class="song-duration">12:29</span>
                 </div>
-                <div class="song-item">
+                <div class="song-item" data-audio="audio-mulk">
+                    <span class="play-icon">▶</span>
                     <span class="song-name">Surah Mulk</span>
                     <span class="song-duration">5:25</span>
                 </div>
-                <div class="song-item">
+                <div class="song-item" data-audio="audio-evening">
+                    <span class="play-icon">▶</span>
                     <span class="song-name">Evening Azkar</span>
                     <span class="song-duration">16:24</span>
                 </div>
@@ -43,23 +45,28 @@
             <!-- CHILL column -->
             <div class="category">
                 <div class="category-title">Chill</div>
-                <div class="song-item">
-                    <span class="song-name">Kun anta</span>
+                <div class="song-item" data-audio="audio-kun">
+                    <span class="play-icon">▶</span>
+                    <span class="song-name">Kun Anta</span>
                     <span class="song-duration">4:34</span>
                 </div>
-                <div class="song-item">
-                    <span class="song-name">Assalamumu Alaykum</span>
+                <div class="song-item" data-audio="audio-assalam">
+                    <span class="play-icon">▶</span>
+                    <span class="song-name">Assalamu Alaykum</span>
                     <span class="song-duration">4:29</span>
                 </div>
-                <div class="song-item">
+                <div class="song-item" data-audio="audio-heya">
+                    <span class="play-icon">▶</span>
                     <span class="song-name">Heya Heya</span>
                     <span class="song-duration">3:20</span>
                 </div>
-                <div class="song-item">
+                <div class="song-item" data-audio="audio-medina">
+                    <span class="play-icon">▶</span>
                     <span class="song-name">Medina</span>
                     <span class="song-duration">4:09</span>
                 </div>
-                <div class="song-item">
+                <div class="song-item" data-audio="audio-living">
+                    <span class="play-icon">▶</span>
                     <span class="song-name">Living Life</span>
                     <span class="song-duration">3:14</span>
                 </div>
@@ -68,45 +75,62 @@
             <!-- MOTIVE column -->
             <div class="category">
                 <div class="category-title">Motive</div>
-                <div class="song-item">
-                    <span class="song-name">Paradaise</span>
+                <div class="song-item" data-audio="audio-paradise">
+                    <span class="play-icon">▶</span>
+                    <span class="song-name">Paradise</span>
                     <span class="song-duration">5:03</span>
                 </div>
-                <div class="song-item">
+                <div class="song-item" data-audio="audio-worth">
+                    <span class="play-icon">▶</span>
                     <span class="song-name">Worth It</span>
                     <span class="song-duration">4:36</span>
                 </div>
-                <div class="song-item">
+                <div class="song-item" data-audio="audio-hawel">
+                    <span class="play-icon">▶</span>
                     <span class="song-name">Hawel Mera Okhra</span>
                     <span class="song-duration">3:27</span>
                 </div>
-                <div class="song-item">
+                <div class="song-item" data-audio="audio-curious">
+                    <span class="play-icon">▶</span>
                     <span class="song-name">Be Curious</span>
                     <span class="song-duration">3:38</span>
                 </div>
             </div>
 
-            <!-- FAV column -->
+            <!-- FAVORITE column -->
             <div class="category">
                 <div class="category-title">Favorite</div>
-                <div class="song-item">
+                <div class="song-item" data-audio="audio-Dandin">
+                    <span class="play-icon">▶</span>
                     <span class="song-name">Humood - Dandin Ma'i</span>
                     <span class="song-duration">6:00</span>
                 </div>
-                <div class="song-item">
+                <div class="song-item" data-audio="audio-Knows">
+                    <span class="play-icon">▶</span>
                     <span class="song-name">God Knows</span>
                     <span class="song-duration">4:00</span>
+                </div>
+                <!-- NEW DUMMY SLOT 1 -->
+                <div class="song-item" data-audio="audio-new1">
+                    <span class="play-icon">▶</span>
+                    <span class="song-name">New Track 1 (Edit Name)</span>
+                    <span class="song-duration">0:00</span>
+                </div>
+                <!-- NEW DUMMY SLOT 2 -->
+                <div class="song-item" data-audio="audio-new2">
+                    <span class="play-icon">▶</span>
+                    <span class="song-name">New Track 2 (Edit Name)</span>
+                    <span class="song-duration">0:00</span>
                 </div>
             </div>
         </div>
 
-        <!-- footer -->
         <div class="footer-note">
             ✦ Nuha's · stuff ✦
         </div>
     </div>
 
-    <!-- Audio elements with your files (hidden, just for reference) -->
+    <!-- Hidden Audio Elements -->
     <div style="display: none;">
         <audio id="audio-morning" src="music/Morning Adhkar.mp3"></audio>
         <audio id="audio-yaseen" src="music/Surah Yasin.mp3"></audio>
@@ -123,8 +147,12 @@
         <audio id="audio-curious" src="music/motive3.mp3"></audio>
         <audio id="audio-Dandin" src="music/Humood - Dandin Ma'i.mp3"></audio>
         <audio id="audio-Knows" src="music/God Knows.mp3"></audio>
+        <!-- DUMMY AUDIO ELEMENTS -->
+        <audio id="audio-new1" src="music/Back To You.mp3"></audio>
+        <audio id="audio-new2" src="music/La Ilaha.mp3"></audio>
     </div>
-<script src="playList.js"></script>
+
+    <script src="playList.js"></script>
 </body>
 
 </html>
